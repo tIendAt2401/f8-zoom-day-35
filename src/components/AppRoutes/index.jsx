@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route, HashRouter } from "react-router";
+import {Routes, Route, HashRouter } from "react-router-dom";
 import Navigation from "../Navigation";
 import Home from "../../pages/Home";
 import CounterPage from "../../pages/Counter";
